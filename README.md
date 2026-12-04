@@ -3,6 +3,11 @@
 A website where people in Iraq can report pollution (rubbish, smoke, sewage and so on) with a photo
 and a location, and see every confirmed report on a map. Launched for Baghdad and Karbala.
 
+**Live site:** https://alizaid008.github.io/Green-Code/
+
+The live site is the free static version: map, news, stats and the report form (reports are
+sent by WhatsApp). Accounts, points and the admin page need the Node server below.
+
 ## Pages
 
 - **Home**: a 3D map of Iraq and the latest numbers
@@ -40,7 +45,16 @@ Set these as environment variables, or put the first three in `static.config.jso
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Optional Telegram alerts for new reports |
 | `SUPABASE_URL`, `SUPABASE_KEY` | Optional hosted database |
 
-## Deploying
+## Updating the live site
+
+The GitHub Pages site is the `docs` folder. After adding points through the local admin page:
+
+```
+npm run pages
+git add docs && git commit -m "Update map" && git push
+```
+
+## Deploying the full version
 
 See [DEPLOY.md](DEPLOY.md) for Render and [FREE-HOSTING.md](FREE-HOSTING.md) for a free static
 version (`node scripts/build-static.js`).
