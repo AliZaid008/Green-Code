@@ -5,6 +5,10 @@ and a location, and see every confirmed report on a map. Launched for Baghdad an
 
 **Live site:** https://alizaid008.github.io/Green-Code/
 
+![The home page with a 3D map of Iraq](screenshots/home.jpg)
+
+![The pollution map](screenshots/map.jpg)
+
 The live site is the free static version: map, news, stats and the report form (reports are
 sent by WhatsApp). Accounts, points and the admin page need the Node server below.
 
